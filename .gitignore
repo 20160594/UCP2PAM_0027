@@ -1,0 +1,10 @@
+/node_modules
+.vercel
+.env*.local
+*.iml
+.gradle/
+/local.properties
+/.idea/
+/build/
+.kotlin/
+*.log
